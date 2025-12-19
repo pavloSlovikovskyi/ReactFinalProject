@@ -2,7 +2,6 @@ import { createSlice, createAsyncThunk } from '@reduxjs/toolkit'
 
 const API_URL = 'https://dummyjson.com/todos'
 
-// thunk для початкового завантаження з API
 export const fetchTodos = createAsyncThunk('todos/fetchTodos', async () => {
   const res = await fetch(API_URL)
   const data = await res.json()

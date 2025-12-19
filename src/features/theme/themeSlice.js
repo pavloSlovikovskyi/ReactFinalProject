@@ -1,7 +1,7 @@
 import { createSlice } from '@reduxjs/toolkit'
 
 const initialState = {
-  mode: 'light', // 'light' або 'dark'
+  mode: 'light',
 }
 
 const themeSlice = createSlice({

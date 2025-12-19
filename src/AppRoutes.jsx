@@ -7,12 +7,12 @@ import TodoMUIPage from './pages/TodoMUIPage'
 function AppRoutes()
 {
     return(
-            <Routes>
-          <Route path="/" element={<Home />} />
-          <Route path="/lab2" element={<Lab2 />} />
-          <Route path="/lab3" element={<Lab3 />} />
-          <Route path="/todo-list" element={<TodoMUIPage />} /> 
-            </Routes>
+          <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/lab2" element={<Lab2 />} />
+            <Route path="/lab3" element={<Lab3 />} />
+            <Route path="/todo-list" element={<TodoMUIPage />} /> 
+          </Routes>
     )
 }
 export default AppRoutes

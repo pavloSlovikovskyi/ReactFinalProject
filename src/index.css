@@ -1,1 +1,17 @@
 @import "tailwindcss";
+
+@variant dark (&:where(.dark, .dark *));
+
+html, body {
+  @apply h-full w-full transition-colors duration-300;
+  /* прибираємо жорсткий фон тут */
+  /* НЕ: @apply bg-slate-50 text-slate-900; */
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+html.dark body {
+  @apply bg-slate-950 text-slate-100;
+}
