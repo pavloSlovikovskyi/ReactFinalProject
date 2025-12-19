@@ -1,9 +1,14 @@
 import Layout from './Layout.jsx'
 import AppRoutes from './AppRoutes.jsx'
+import ThemeProvider from './providers/ThemeProvider.jsx'
 
 function App() {
   return (
-    <Layout><AppRoutes/></Layout>
+    <ThemeProvider>
+      <Layout>
+        <AppRoutes />
+      </Layout>
+    </ThemeProvider>
   )
 }
 
